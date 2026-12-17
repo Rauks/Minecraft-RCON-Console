@@ -17,8 +17,8 @@ serde = "1.0.229"
 serde_json = { version = "1.0.157", features = ["indexmap"] }
 thiserror = "2.0.21"
 tokio = { version = "1.54.2", features = ["process"] }
-tracing = "0.1.44"
-tracing-subscriber = { version = "0.3.23", features = ["env-filter", "json"], optional = true }
+tracing = "0.1.45"
+tracing-subscriber = { version = "0.3.24", features = ["env-filter", "json"], optional = true }
 tracing-opentelemetry = { version = "0.34.0", optional = true }
 tracing-log = "0.2.0"
 utoipa = { version = "6.0.0", features = ["uuid", "rocket_extras"] }
