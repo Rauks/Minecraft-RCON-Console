@@ -1,4 +1,4 @@
-FROM docker.io/arm64v8/debian:13.8-slim@sha256:7cba939ce1f5881c0ac9fb395d8e0e125a395bb722f623c017513b998d9d50e2
+FROM docker.io/arm64v8/debian:13.8-slim@sha256:e1c0ce43b5e14692bc0d74bcf3cc44aae2187c7e8b136e7d13ac1513742043e7
 
 ENV DEBIAN_FRONTEND=noninteractive
 
