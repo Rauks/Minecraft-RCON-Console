@@ -13,7 +13,7 @@ opentelemetry-semantic-conventions = { version = "0.33.1", optional = true }
 rand = "0.10.5"
 rocket = { version = "0.5.4", features = ["json"] }
 rocket_prometheus = { version = "0.11.0", optional = true }
-serde = "1.0.229"
+serde = "1.0.230"
 serde_json = { version = "1.0.157", features = ["indexmap"] }
 thiserror = "2.0.24"
 tokio = { version = "1.54.2", features = ["process"] }
